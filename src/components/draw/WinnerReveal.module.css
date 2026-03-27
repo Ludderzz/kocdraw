@@ -1,0 +1,65 @@
+.overlay { position:fixed;inset:0;background:rgba(0,0,0,0.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);z-index:500;display:flex;align-items:center;justify-content:center;padding:20px; }
+
+.card {
+  background: #111;
+  border: 1px solid var(--border-strong);
+  border-radius: 22px;
+  padding: 44px 52px;
+  text-align: center;
+  max-width: 560px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 0 0 1px rgba(212,160,23,0.08), 0 40px 100px rgba(0,0,0,0.75), 0 0 70px rgba(212,160,23,0.07) inset;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  z-index: 501;
+}
+.cardWide { max-width: 800px; }
+
+.crownRow { display:flex;align-items:center;gap:12px;width:100%; }
+.crown { font-size:22px;color:var(--koc-gold);filter:drop-shadow(0 0 8px rgba(212,160,23,0.6)); }
+.line { flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(212,160,23,0.38),transparent); }
+.crownLabel { font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:5px;color:var(--koc-gold);white-space:nowrap;text-transform:uppercase; }
+
+.ticketSection { display:flex;flex-direction:column;align-items:center;gap:8px; }
+.ticketLabel { font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:3px;color:rgba(212,160,23,0.45);text-transform:uppercase; }
+.ticketBox { background:rgba(212,160,23,0.06);border:1px solid rgba(212,160,23,0.28);border-radius:10px;padding:16px 36px;min-width:240px;display:flex;align-items:center;justify-content:center; }
+.ticketNumber { font-family:'Bebas Neue',sans-serif;font-size:46px;letter-spacing:4px;background:linear-gradient(135deg,var(--koc-gold-dim),var(--koc-gold-light),var(--koc-gold3),var(--koc-gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 0 20px rgba(212,160,23,0.25)); }
+
+.nameSection { display:flex;flex-direction:column;align-items:center;gap:5px; }
+.nameLabel { font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:3px;color:rgba(212,160,23,0.45);text-transform:uppercase; }
+.winnerName { font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:2px;color:#fff;text-shadow:0 0 30px rgba(212,160,23,0.2); }
+
+/* Multi-winner */
+.multiGrid { display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;width:100%;max-height:50vh;overflow-y:auto;padding-right:4px; }
+.multiCard { background:rgba(212,160,23,0.06);border:1px solid rgba(212,160,23,0.2);border-radius:10px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center; }
+.firstPlace { background:rgba(212,160,23,0.12);border-color:rgba(212,160,23,0.5);box-shadow:0 0 20px rgba(212,160,23,0.1); }
+.blankCard { background:rgba(239,68,68,0.07)!important;border-color:rgba(239,68,68,0.25)!important; }
+.placeLabel { font-size:20px;line-height:1; }
+.multiTicket { font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:2px;background:linear-gradient(135deg,var(--koc-gold-dim),var(--koc-gold-light),var(--koc-gold3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text; }
+.multiName { font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;color:#fff;word-break:break-word; }
+.blankName { color:#fca5a5!important;font-style:italic; }
+.revealingNext { grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:9px;font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:1.5px;color:rgba(212,160,23,0.55);padding:10px; }
+.drawSpinner { width:14px;height:14px;border:2px solid rgba(212,160,23,0.2);border-top-color:var(--koc-gold);border-radius:50%;animation:spin 0.7s linear infinite;display:inline-block; }
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Blank warning */
+.blankWinnerName { color:#fca5a5!important;font-size:22px!important;font-family:'Bebas Neue',sans-serif!important; }
+.blankWarning { display:flex;align-items:flex-start;gap:11px;background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.25);border-radius:11px;padding:12px 16px;text-align:left;width:100%; }
+.blankWarningIcon { font-size:18px;flex-shrink:0;margin-top:1px; }
+.blankWarningTitle { font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:2px;color:#fca5a5;text-transform:uppercase;margin-bottom:3px; }
+.blankWarningDesc { font-family:'Nunito',sans-serif;font-size:11px;color:rgba(252,165,165,0.6);line-height:1.5; }
+
+/* Proof row */
+.proofRow { display:flex;align-items:center;gap:12px;background:rgba(212,160,23,0.04);border:1px solid rgba(212,160,23,0.1);border-radius:9px;padding:10px 16px;width:100%;justify-content:center;flex-wrap:wrap; }
+.proofItem { display:flex;flex-direction:column;align-items:center;gap:2px; }
+.proofLabel { font-family:'Nunito',sans-serif;font-size:8px;font-weight:800;letter-spacing:1.5px;color:rgba(212,160,23,0.38);text-transform:uppercase; }
+.proofValue { font-family:'Nunito',sans-serif;font-size:11px;font-weight:700;color:var(--koc-white-dim); }
+.proofDot { width:3px;height:3px;border-radius:50%;background:rgba(212,160,23,0.22); }
+
+/* Buttons */
+.buttonRow { display:flex;gap:9px;flex-wrap:wrap;justify-content:center;width:100%; }
+.redrawPromptBtn { font-size:13px!important;letter-spacing:2px!important;padding:12px 26px!important;flex:1; }
+.closeBtn { padding:12px 26px!important;font-size:13px!important; }

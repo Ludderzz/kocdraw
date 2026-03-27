@@ -1,0 +1,34 @@
+.root {
+  min-height: 100vh;
+  background: #000;
+  position: relative;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Main column sits right of sidebar */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #000;
+}
+
+.content {
+  flex: 1;
+  padding: 28px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 1080px;
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .layout { flex-direction: column; }
+  .content { padding: 16px; }
+}

@@ -1,0 +1,86 @@
+/* KoC nav bar: pure black, gold bottom border line, logo left */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: #000;
+  border-bottom: 3px solid var(--gold);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 10px 24px;
+  flex-wrap: wrap;
+}
+
+/* Circular logo exactly as on KoC site */
+.logo {
+  height: 58px;
+  width: 58px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+  padding: 2px;
+  box-shadow: 0 0 12px rgba(200,169,81,0.3);
+  flex-shrink: 0;
+  background: #000;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.comp {
+  font-family: 'Nunito', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+
+/* Pill badges matching KoC's category labels */
+.badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-family: 'Nunito', sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #000;
+  background: var(--gold);
+  padding: 3px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  text-transform: uppercase;
+}
+
+.clockWrap {
+  padding-left: 16px;
+  border-left: 1px solid var(--border);
+}
