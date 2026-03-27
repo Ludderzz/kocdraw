@@ -63,3 +63,25 @@
 .buttonRow { display:flex;gap:9px;flex-wrap:wrap;justify-content:center;width:100%; }
 .redrawPromptBtn { font-size:13px!important;letter-spacing:2px!important;padding:12px 26px!important;flex:1; }
 .closeBtn { padding:12px 26px!important;font-size:13px!important; }
+
+/* ── Mobile WinnerReveal ── */
+@media (max-width: 600px) {
+  .card { padding: 28px 20px; gap: 18px; border-radius: 16px; }
+  .cardWide { max-width: 100%; }
+  .ticketNumber { font-size: 34px; letter-spacing: 2px; }
+  .winnerName { font-size: 26px; }
+  .ticketBox { padding: 12px 20px; min-width: 0; width: 100%; }
+  .proofRow { gap: 8px; flex-direction: column; padding: 10px; }
+  .proofDot { display: none; }
+  .proofItem { flex-direction: row; justify-content: space-between; width: 100%; }
+  .multiGrid { grid-template-columns: 1fr 1fr; }
+  .buttonRow { flex-direction: column; }
+  .redrawPromptBtn, .closeBtn { width: 100% !important; }
+}
+
+@media (max-width: 380px) {
+  .card { padding: 20px 14px; }
+  .ticketNumber { font-size: 28px; }
+  .winnerName { font-size: 22px; }
+  .multiGrid { grid-template-columns: 1fr; }
+}

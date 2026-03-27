@@ -1,59 +1,47 @@
-.wrapper { display: flex; flex-direction: column; gap: 10px; background: #111; border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+.wrapper { display: flex; flex-direction: column; gap: 10px; background: #111; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
 .topRow { display: flex; flex-direction: column; gap: 10px; }
-.labelRow { display: flex; align-items: center; justify-content: space-between; }
+.labelRow { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+.label { font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 2px; color: var(--gold); text-transform: uppercase; }
+.current { font-family: 'Bebas Neue', sans-serif; font-size: 15px; color: var(--gold-bright); }
 
-.label { font-family: 'Bebas Neue', sans-serif; font-size: 14px; letter-spacing: 2px; color: var(--gold); text-transform: uppercase; }
-.current { font-family: 'Bebas Neue', sans-serif; font-size: 16px; color: var(--gold); }
-
-.presets { display: flex; gap: 7px; flex-wrap: wrap; }
+.presets { display: flex; gap: 6px; flex-wrap: wrap; }
 .preset {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 14px;
-  letter-spacing: 1px;
-  background: #161616;
-  border: 1px solid var(--border-strong);
-  color: var(--gold);
-  border-radius: 7px;
-  padding: 8px 16px;
-  cursor: pointer;
-  transition: all 0.18s ease;
-  min-width: 48px;
-  text-align: center;
+  font-family: 'Bebas Neue', sans-serif; font-size: 13px; letter-spacing: 1px;
+  background: #161616; border: 1px solid var(--border); color: var(--gold);
+  border-radius: 6px; padding: 8px 14px; cursor: pointer; transition: all 0.18s ease;
+  min-width: 44px; text-align: center; flex: 1; max-width: 80px;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
 }
-.preset:hover { background: rgba(212,160,23,0.14); border-color: var(--gold2); }
-.preset.active { background: linear-gradient(135deg, var(--koc-gold-dim), var(--koc-gold)); border-color: var(--gold); color: #000; box-shadow: 0 3px 14px rgba(212,160,23,0.35); }
+.preset:hover { background: rgba(200,169,81,0.1); border-color: var(--border-strong); }
+.preset.active { background: linear-gradient(135deg, var(--gold-dim), var(--gold)); border-color: var(--gold); color: #000; box-shadow: 0 2px 10px rgba(200,169,81,0.3); }
 
 .customRow { display: flex; gap: 8px; align-items: center; }
 .input {
-  flex: 1;
-  background: #161616;
-  border: 1px solid var(--border-strong);
-  border-radius: 7px;
-  padding: 9px 12px;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 15px;
-  color: var(--text);
-  outline: none;
-  transition: border-color 0.2s;
-  -moz-appearance: textfield;
+  flex: 1; background: #0a0a0a; border: 1px solid var(--border-strong); border-radius: 6px;
+  padding: 10px 12px; font-family: 'Bebas Neue', sans-serif; font-size: 15px;
+  color: var(--text); outline: none; transition: border-color 0.2s;
+  -moz-appearance: textfield; min-width: 0;
 }
 .input::-webkit-outer-spin-button,.input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
-.input:focus { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(212,160,23,0.12); }
+.input:focus { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(200,169,81,0.1); }
 .input::placeholder { font-family: 'Nunito', sans-serif; font-size: 12px; color: var(--text-faint); }
-.applyBtn { padding: 9px 20px !important; font-size: 13px !important; }
+.applyBtn { padding: 10px 18px !important; font-size: 13px !important; flex-shrink: 0; }
 
-.hint { font-family: 'Nunito', sans-serif; font-size: 11px; font-weight: 700; display: flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 7px; }
+.hint { font-family: 'Nunito', sans-serif; font-size: 11px; font-weight: 700; display: flex; align-items: flex-start; gap: 6px; padding: 8px 11px; border-radius: 6px; line-height: 1.5; }
 .hintOk { color: rgba(34,197,94,0.85); background: rgba(34,197,94,0.07); border: 1px solid rgba(34,197,94,0.18); }
 .hintWarning { color: rgba(245,158,11,0.9); background: rgba(245,158,11,0.07); border: 1px solid rgba(245,158,11,0.2); }
 
-/* Dupe toggle */
-.dupeToggle { display: flex; align-items: center; gap: 10px; cursor: pointer; padding: 9px 12px; background: #111; border: 1px solid rgba(212,160,23,0.12); border-radius: 9px; transition: all 0.2s; user-select: none; }
-.dupeToggle:hover { background: rgba(200,169,81,0.08); border-color: var(--text-faint); }
-
-.checkbox { width: 19px; height: 19px; border: 1.5px solid rgba(212,160,23,0.35); border-radius: 5px; background: #111; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all 0.2s; cursor: pointer; }
-.checkbox.checked { background: linear-gradient(135deg, var(--koc-gold-dim), var(--koc-gold)); border-color: var(--gold); box-shadow: 0 0 8px rgba(212,160,23,0.3); }
-.checkmark { font-size: 11px; font-weight: 900; color: #000; line-height: 1; }
-
-.dupeLabel { display: flex; flex-direction: column; gap: 1px; }
+.dupeToggle { display: flex; align-items: center; gap: 10px; cursor: pointer; padding: 10px 12px; background: #111; border: 1px solid var(--border); border-radius: 8px; transition: all 0.2s; user-select: none; touch-action: manipulation; }
+.dupeToggle:hover { background: #161616; border-color: var(--border-strong); }
+.checkbox { width: 20px; height: 20px; border: 1.5px solid var(--border-strong); border-radius: 5px; background: #0a0a0a; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all 0.2s; cursor: pointer; min-width: 20px; }
+.checkbox.checked { background: linear-gradient(135deg, var(--gold-dim), var(--gold)); border-color: var(--gold); box-shadow: 0 0 8px rgba(200,169,81,0.25); }
+.checkmark { font-size: 12px; font-weight: 900; color: #000; line-height: 1; }
+.dupeLabel { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .dupeLabelMain { font-family: 'Bebas Neue', sans-serif; font-size: 12px; letter-spacing: 1.5px; color: var(--gold); text-transform: uppercase; }
 .dupeLabelSub { font-family: 'Nunito', sans-serif; font-size: 11px; color: var(--text-dim); }
+
+@media (max-width: 480px) {
+  .preset { font-size: 12px; padding: 8px 10px; }
+  .customRow { flex-wrap: wrap; }
+  .applyBtn { width: 100%; text-align: center; }
+}

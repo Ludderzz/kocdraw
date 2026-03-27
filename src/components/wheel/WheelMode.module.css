@@ -27,3 +27,21 @@
 .historyPlace { font-family:'Nunito',sans-serif;font-size:9px;font-weight:800;color:rgba(212,160,23,0.35);width:22px;flex-shrink:0; }
 .historyName { flex:1;font-family:'Nunito',sans-serif;font-size:12px;font-weight:600;color:var(--text-dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
 .historyTicket { font-family:'Bebas Neue',sans-serif;font-size:11px;color:var(--gold);flex-shrink:0; }
+
+/* ── Mobile WheelMode ── */
+@media (max-width: 700px) {
+  .main { flex-direction: column; gap: 20px; }
+  .wheelWrap { width: 100%; }
+  .canvas { width: 100% !important; height: auto !important; max-width: 400px; }
+  .sidebar { padding-top: 0; }
+  .spinBtn { width: 100%; max-width: 360px; }
+  .statCard { padding: 14px; }
+  .statNum { font-size: 28px; }
+  .winnerName { font-size: 18px; }
+  .winnerTicket { font-size: 14px; }
+}
+
+@media (max-width: 420px) {
+  .canvas { max-width: 320px; }
+  .spinBtn { font-size: 16px !important; }
+}

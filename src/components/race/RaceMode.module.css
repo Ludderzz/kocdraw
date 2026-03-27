@@ -32,3 +32,25 @@
 .winnerSummaryLabel { font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:3px;color:rgba(212,160,23,0.55);text-transform:uppercase;margin-bottom:3px; }
 .winnerSummaryName { font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1px;color:#fff; }
 .winnerSummaryName span { font-family:'Bebas Neue',sans-serif;font-size:13px;color:var(--gold);font-weight:600;margin-left:7px; }
+
+/* ── Mobile RaceMode ── */
+@media (max-width: 700px) {
+  .track { padding: 12px 12px; gap: 8px; }
+  .trackHeader { padding-left: 90px; }
+  .laneInfo { width: 90px; gap: 5px; }
+  .laneIcon { font-size: 15px; }
+  .laneName { font-size: 11px; }
+  .lane { height: 30px; }
+  .laneTrack { height: 18px; }
+  .place { width: 26px; font-size: 15px; }
+  .raceBtn { width: 100%; max-width: 360px; font-size: 15px !important; padding: 14px 24px !important; }
+  .winnerSummary { padding: 16px 20px; }
+  .winnerSummaryName { font-size: 15px; }
+}
+
+@media (max-width: 420px) {
+  .laneInfo { width: 76px; }
+  .trackHeader { padding-left: 76px; }
+  .laneName { font-size: 10px; }
+  .place { display: none; }
+}

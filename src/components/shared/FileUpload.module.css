@@ -5,14 +5,15 @@
   border: 2px dashed var(--border);
   border-radius: 10px;
   background: #111;
-  padding: 32px 24px;
+  padding: 28px 20px;
   text-align: center;
   cursor: pointer;
   transition: border-color 0.2s, background 0.2s;
-  min-height: 175px;
+  min-height: 160px;
   display: flex;
   align-items: center;
   justify-content: center;
+  -webkit-tap-highlight-color: transparent;
 }
 .dropzone:hover { border-color: var(--gold2); background: #161616; }
 .dragging { border-color: var(--gold) !important; background: rgba(200,169,81,0.06) !important; }
@@ -20,57 +21,39 @@
 
 .state { display: flex; flex-direction: column; align-items: center; gap: 7px; width: 100%; }
 .uploadIcon { color: var(--gold2); margin-bottom: 4px; }
+.uploadIcon svg { width: 32px; height: 32px; }
 
-.label {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 15px;
-  letter-spacing: 2px;
-  color: var(--gold);
-}
+.label { font-family: 'Bebas Neue', sans-serif; font-size: 15px; letter-spacing: 2px; color: var(--gold); }
 .sub { font-size: 13px; color: var(--text-dim); font-family: 'Nunito', sans-serif; }
 
-.formatBadges { display: flex; gap: 5px; margin: 4px 0; }
-.badge {
-  background: var(--gold);
-  color: #000;
-  font-family: 'Nunito', sans-serif;
-  font-size: 10px;
-  font-weight: 800;
-  padding: 2px 8px;
-  border-radius: 4px;
-}
-.hint { font-size: 11px; color: var(--text-faint); max-width: 380px; line-height: 1.6; font-family: 'Nunito', sans-serif; }
-.limit { font-family: 'Bebas Neue', sans-serif; font-size: 11px; letter-spacing: 2px; color: var(--text-faint); margin-top: 3px; }
+.formatBadges { display: flex; gap: 5px; margin: 4px 0; flex-wrap: wrap; justify-content: center; }
+.badge { background: var(--gold); color: #000; font-family: 'Nunito', sans-serif; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 4px; }
 
-.successIcon { font-size: 28px; color: var(--gold); animation: pulse 2s ease infinite; }
-@keyframes pulse { 0%,100%{transform:scale(1)}50%{transform:scale(1.12)} }
+.hint { font-size: 11px; color: var(--text-faint); max-width: 340px; line-height: 1.6; font-family: 'Nunito', sans-serif; }
+.limit { font-family: 'Bebas Neue', sans-serif; font-size: 11px; letter-spacing: 1.5px; color: var(--text-faint); margin-top: 3px; }
 
-.compTitle {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 20px;
-  letter-spacing: 2px;
-  color: var(--gold);
-}
+.successIcon { font-size: 26px; color: var(--gold); animation: pulse 2s ease infinite; }
+@keyframes pulse { 0%,100%{transform:scale(1)}50%{transform:scale(1.1)} }
+
+.compTitle { font-family: 'Bebas Neue', sans-serif; font-size: 18px; letter-spacing: 2px; color: var(--gold); }
 .fileName { font-size: 12px; font-weight: 700; color: var(--text-dim); font-family: 'Nunito', sans-serif; }
-.count {}
-.countNum { font-family: 'Bebas Neue', sans-serif; font-size: 30px; color: var(--gold); }
+.countNum { font-family: 'Bebas Neue', sans-serif; font-size: 28px; color: var(--gold); }
 .countLabel { font-size: 13px; color: var(--text-dim); font-family: 'Nunito', sans-serif; }
 .change { font-size: 11px; color: var(--text-faint); margin-top: 4px; font-family: 'Nunito', sans-serif; }
 
-.spinner { width: 32px; height: 32px; border: 2px solid rgba(200,169,81,0.15); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; margin-bottom: 8px; }
+.spinner { width: 30px; height: 30px; border: 2px solid rgba(200,169,81,0.15); border-top-color: var(--gold); border-radius: 50%; animation: spin 0.8s linear infinite; margin-bottom: 8px; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .error {
-  margin-top: 8px;
-  background: rgba(239,68,68,0.08);
-  border: 1px solid rgba(239,68,68,0.25);
-  border-radius: 6px;
-  padding: 9px 13px;
-  font-size: 12px;
-  color: #fca5a5;
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  line-height: 1.5;
-  font-family: 'Nunito', sans-serif;
+  margin-top: 8px; background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.25);
+  border-radius: 6px; padding: 9px 13px; font-size: 12px; color: #fca5a5;
+  display: flex; align-items: flex-start; gap: 7px; line-height: 1.5; font-family: 'Nunito', sans-serif;
+}
+
+@media (max-width: 480px) {
+  .dropzone { padding: 20px 14px; min-height: 140px; }
+  .label { font-size: 13px; }
+  .hint { font-size: 10px; }
+  .countNum { font-size: 24px; }
+  .compTitle { font-size: 15px; }
 }

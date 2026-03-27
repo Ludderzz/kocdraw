@@ -187,7 +187,7 @@ export default function WheelMode({ spreadsheet, onResult }) {
               <div className={styles.pointer}>▼</div>
               <canvas
                 ref={canvasRef}
-                width={480} height={480}
+                width={420} height={420}
                 className={styles.canvas}
               />
               <motion.button

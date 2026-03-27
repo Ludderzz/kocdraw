@@ -1,15 +1,14 @@
 .root {
   min-height: 100vh;
   background: #000;
-  position: relative;
 }
 
+/* Desktop: sidebar + main side-by-side */
 .layout {
   display: flex;
   min-height: 100vh;
 }
 
-/* Main column sits right of sidebar */
 .main {
   flex: 1;
   display: flex;
@@ -20,15 +19,21 @@
 
 .content {
   flex: 1;
-  padding: 28px 36px;
+  padding: 24px 32px;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 24px;
   max-width: 1080px;
   width: 100%;
 }
 
+/* ── Tablet ── */
 @media (max-width: 900px) {
   .layout { flex-direction: column; }
-  .content { padding: 16px; }
+  .content { padding: 16px 16px 32px; }
+}
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+  .content { padding: 12px 12px 40px; gap: 16px; }
 }

@@ -1,45 +1,37 @@
-.wrapper { display: flex; flex-direction: column; gap: 24px; max-width: 680px; margin: 0 auto; }
-.header { display: flex; flex-direction: column; gap: 7px; }
+.wrapper { display: flex; flex-direction: column; gap: 20px; max-width: 680px; margin: 0 auto; width: 100%; }
+.header { display: flex; flex-direction: column; gap: 6px; }
 
 .modeTag {
-  display: inline-block;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 11px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  color: var(--gold);
-  background: rgba(200,169,81,0.08);
-  border: 1px solid var(--border);
-  padding: 3px 12px;
-  border-radius: 20px;
-  align-self: flex-start;
+  display: inline-block; font-family: 'Bebas Neue', sans-serif; font-size: 11px;
+  letter-spacing: 2.5px; text-transform: uppercase; color: #000; background: var(--gold);
+  padding: 3px 10px; border-radius: 4px; align-self: flex-start;
 }
-
-.title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 32px;
-  letter-spacing: 2px;
-  background: linear-gradient(135deg, var(--koc-gold-dim), var(--koc-gold), var(--koc-gold-light));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  line-height: 1;
-}
+.title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 2px; color: var(--gold); line-height: 1; }
 .desc { font-family: 'Nunito', sans-serif; font-size: 14px; color: var(--text-dim); line-height: 1.6; }
 
-.drawSection { display: flex; flex-direction: column; align-items: center; gap: 14px; background: #111; border: 1px solid var(--border); border-radius: 18px; padding: 28px; }
+.drawSection { display: flex; flex-direction: column; align-items: center; gap: 14px; background: #111; border: 1px solid var(--border); border-radius: 12px; padding: 24px 20px; }
 
-.entryInfo { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; justify-content: center; }
+.entryInfo { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: center; }
 .infoBlock { display: flex; flex-direction: column; align-items: center; gap: 3px; }
-.infoNum { font-family: 'Bebas Neue', sans-serif; font-size: 24px; color: var(--gold); }
-.infoLabel { font-family: 'Nunito', sans-serif; font-size: 9px; font-weight: 800; letter-spacing: 1.5px; color: rgba(255,255,255,0.3); text-transform: uppercase; }
-.infoSep { width: 1px; height: 36px; background: rgba(212,160,23,0.18); }
+.infoNum { font-family: 'Bebas Neue', sans-serif; font-size: 22px; color: var(--gold); }
+.infoLabel { font-family: 'Nunito', sans-serif; font-size: 9px; font-weight: 800; letter-spacing: 1px; color: var(--text-faint); text-transform: uppercase; }
+.infoSep { width: 1px; height: 32px; background: var(--border); }
 
-.drawBtn { font-size: 18px !important; padding: 16px 52px !important; letter-spacing: 3px !important; box-shadow: 0 0 30px rgba(212,160,23,0.15); }
-.runningText { display: flex; align-items: center; gap: 10px; }
-.drawSpinner { width: 15px; height: 15px; border: 2px solid rgba(0,0,0,0.25); border-top-color: #000; border-radius: 50%; animation: spin 0.7s linear infinite; display: inline-block; }
-@keyframes spin{to{transform:rotate(360deg)}}
+.drawBtn { font-size: 17px !important; padding: 15px 48px !important; letter-spacing: 2.5px !important; width: 100%; max-width: 360px; }
+.runningText { display: flex; align-items: center; gap: 10px; justify-content: center; }
+.drawSpinner { width: 15px; height: 15px; border: 2px solid rgba(0,0,0,0.25); border-top-color: #000; border-radius: 50%; animation: spin 0.7s linear infinite; display: inline-block; flex-shrink: 0; }
+@keyframes spin { to { transform: rotate(360deg); } }
 
-.blankNotice { display: flex; align-items: flex-start; gap: 9px; background: rgba(239,68,68,0.07); border: 1px solid rgba(239,68,68,0.2); border-radius: 9px; padding: 11px 14px; font-family: 'Nunito', sans-serif; font-size: 12px; color: rgba(252,165,165,0.85); line-height: 1.55; }
+.blankNotice { display: flex; align-items: flex-start; gap: 9px; background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.22); border-radius: 8px; padding: 11px 14px; font-family: 'Nunito', sans-serif; font-size: 12px; color: rgba(252,165,165,0.85); line-height: 1.55; }
 .blankNotice span:first-child { font-size: 15px; flex-shrink: 0; }
 .blankNotice strong { color: #fca5a5; font-weight: 800; }
+
+@media (max-width: 600px) {
+  .wrapper { gap: 16px; }
+  .title { font-size: 24px; }
+  .desc { font-size: 13px; }
+  .drawSection { padding: 18px 14px; gap: 12px; }
+  .infoSep { display: none; }
+  .entryInfo { gap: 14px; }
+  .drawBtn { padding: 14px 28px !important; font-size: 15px !important; }
+}

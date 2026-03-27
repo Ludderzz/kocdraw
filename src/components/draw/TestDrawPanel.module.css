@@ -91,3 +91,19 @@
 
 .resultActions { display:flex;gap:9px;justify-content:center;flex-wrap:wrap; }
 .rerunBtn { padding:10px 26px!important;font-size:13px!important;letter-spacing:2px!important; }
+
+/* ── Mobile TestDrawPanel ── */
+@media (max-width: 600px) {
+  .body { padding: 14px; gap: 14px; }
+  .poolBreakdown { gap: 6px; }
+  .poolBlock { padding: 10px 12px; min-width: 80px; }
+  .poolValue { font-size: 18px; }
+  .rangeSection { padding: 12px 14px; }
+  .rangeInputs { gap: 8px; }
+  .numInput { font-size: 15px; padding: 9px 10px; }
+  .resultGrid { padding: 10px; }
+  .hashBlock { padding: 8px; }
+  .hash { font-size: 8px; }
+  .resultActions { flex-direction: column; }
+  .rerunBtn { width: 100% !important; }
+}

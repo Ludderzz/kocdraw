@@ -66,3 +66,27 @@
 
 .noResults { padding:40px;text-align:center;font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:2px;color:rgba(212,160,23,0.3); }
 .footer { padding:9px 18px;border-top:1px solid rgba(212,160,23,0.08);font-family:'Nunito',sans-serif;font-size:9px;font-weight:700;letter-spacing:1px;color:rgba(212,160,23,0.2);text-transform:uppercase;text-align:center; }
+
+/* ── Mobile EntriesTable ── */
+@media (max-width: 700px) {
+  .sectionHeader { padding: 12px 14px; }
+  .sectionTitle { font-size: 13px; }
+  .totalBadge { font-size: 10px; padding: 3px 8px; }
+  .toolbar { padding: 10px 12px; gap: 8px; }
+  .tableHead { padding: 0 12px; }
+  .tableBody { height: 360px; }
+  .row { padding: 0 12px; }
+  .colNum { width: 44px; padding-right: 8px; font-size: 9px; }
+  .colTicket { width: 100px; }
+  .colStatus { width: 72px; }
+  .row .colName { font-size: 12px; }
+  .ticketChip { font-size: 10px; padding: 2px 6px; }
+  .winnerTag { font-size: 8px; padding: 2px 6px; }
+  .footer { font-size: 8px; }
+}
+
+@media (max-width: 480px) {
+  .colStatus { display: none; }
+  .tableHead .colStatus { display: none; }
+  .colTicket { width: 90px; }
+}
